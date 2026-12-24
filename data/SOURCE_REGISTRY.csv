@@ -1,0 +1,6 @@
+dataset,publisher,url,distribution,version_or_date,sha256
+Original OSM,OpenStreetMap,https://www.openstreetmap.org/copyright,conditional original file,2026-11-20,90bd993a35507721f99064448989e22b49d4902cb3398171ed3da4518a56af0f
+GN boundaries,UN OCHA / Survey Department,https://data.humdata.org/dataset/cod-ab-lka,external link,exact version to verify,
+Healthcare facilities,SL-NSDI,https://gisapps.nsdi.gov.lk/server/rest/services/Projects/Hospital_All/MapServer,external link,exact historical snapshot to verify,
+Population,DCS,https://www.statistics.gov.lk/Population/StaticalInformation/CPH2024,external link,Census 2024,
+Exposure,EOS-RS,https://eos-rs.org/,external source pending exact product URL,exact version to verify,

@@ -1,0 +1,1 @@
+MIT applies to selected code and tests under synthetic/. CC BY 4.0 applies to README.md. No third-party data or external material is relicensed. Dependencies retain their own licences. Source references and citation metadata are provided for attribution and discovery.\n
