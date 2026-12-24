@@ -1,0 +1,34 @@
+{
+  "title": "Badulla Healthcare Accessibility and Road-Network Resilience Benchmark: Implementation Release",
+  "description": "Selected algorithm implementations and synthetic validation tests supporting the Badulla District healthcare accessibility and road-network resilience research benchmark. Restricted production datasets and integrated road-network geometry are excluded.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Vijayachandran, Thanujan",
+      "affiliation": "Uva Wellassa University of Sri Lanka"
+    },
+    {
+      "name": "Milani, Y.",
+      "affiliation": "Uva Wellassa University of Sri Lanka"
+    },
+    {
+      "name": "Herath, K. W. H. M. I. M.",
+      "affiliation": "Uva Wellassa University of Sri Lanka"
+    },
+    {
+      "name": "Rajapaksha, R. W. V. N. D.",
+      "affiliation": "Uva Wellassa University of Sri Lanka"
+    }
+  ],
+  "license": "MIT",
+  "version": "1.0.1",
+  "keywords": [
+    "Healthcare accessibility",
+    "Road-network resilience",
+    "Graph benchmark",
+    "Geospatial analysis",
+    "Sri Lanka",
+    "Badulla"
+  ],
+  "access_right": "open"
+}

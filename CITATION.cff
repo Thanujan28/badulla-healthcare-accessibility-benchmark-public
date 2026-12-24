@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "Draft citation metadata for the proposed benchmark release; cite the final version when published."
+message: "If you use this software, please cite this implementation release."
 title: "A Reproducible Graph Benchmark for Evaluating Healthcare Accessibility and Road-Network Resilience: A Case Study of Badulla District, Sri Lanka"
-type: dataset
+type: software
 authors:
   - family-names: "Vijayachandran"
     given-names: "Thanujan"
@@ -11,4 +11,5 @@ authors:
     given-names: "K. W. H. M. I. M."
   - family-names: "Rajapaksha"
     given-names: "R. W. V. N. D."
-repository-code: "https://github.com/Thanujan28/badulla-healthcare-accessibility-benchmark-release"
+repository-code: "https://github.com/Thanujan28/badulla-healthcare-accessibility-benchmark-public"
+version: 1.0.1
