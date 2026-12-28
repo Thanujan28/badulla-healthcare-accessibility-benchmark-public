@@ -1,6 +1,6 @@
 {
-  "title": "Badulla Healthcare Accessibility and Road-Network Resilience Benchmark: Implementation Release",
-  "description": "Selected algorithm implementations and synthetic validation tests supporting the Badulla District healthcare accessibility and road-network resilience research benchmark. Restricted production datasets and integrated road-network geometry are excluded.",
+  "title": "Badulla Healthcare Accessibility and Road-Network Resilience Benchmark: Public Implementation",
+  "description": "Selected disruption algorithms, outcome-equivalence analysis, outcome multiplicity and weighting, adapted road-segmentation and destination sensitivity components, and synthetic validation tests. Restricted production datasets and complete experimental outcomes are excluded. The package does not establish independent end-to-end reproduction of the historical numerical findings.",
   "upload_type": "software",
   "creators": [
     {
@@ -21,14 +21,18 @@
     }
   ],
   "license": "MIT",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "keywords": [
     "Healthcare accessibility",
     "Road-network resilience",
     "Graph benchmark",
     "Geospatial analysis",
     "Sri Lanka",
-    "Badulla"
+    "Badulla",
+    "Outcome equivalence",
+    "Transportation infrastructure resilience",
+    "Road-network vulnerability",
+    "Scenario weighting"
   ],
   "access_right": "open"
 }

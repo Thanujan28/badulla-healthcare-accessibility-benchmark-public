@@ -8,6 +8,7 @@ Sri Lanka.
 
 - v1.0.0: Initial licensed implementation release.
 - v1.0.1: Archival metadata and software citation update.
+- v1.1.0: Public outcome-equivalence and sensitivity implementation.
 
 Existing releases remain preserved for research citation and provenance.
 
@@ -65,11 +66,11 @@ applicable original licensing terms.
 
 See CITATION.cff for software citation information.
 
-The archival identifier currently recorded in the citation metadata is:
+The historical archival identifier associated with the earlier release is:
 
 https://doi.org/10.5281/zenodo.25602128
 
-Consult the DOI landing page for the corresponding archival record.
+Consult the DOI landing page for the corresponding historical archival record. A separate DOI for v1.1.0 is not claimed here.
 
 ## Outcome-equivalence extension
 
