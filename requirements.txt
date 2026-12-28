@@ -1,3 +1,2 @@
-# Minimal dependencies for the released NumPy-based components and synthetic checks.
-# These are unpinned review-install requirements, NOT the historical experiment environment.
 numpy
+pyarrow

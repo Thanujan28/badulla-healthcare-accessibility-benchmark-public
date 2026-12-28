@@ -70,3 +70,20 @@ The archival identifier currently recorded in the citation metadata is:
 https://doi.org/10.5281/zenodo.25602128
 
 Consult the DOI landing page for the corresponding archival record.
+
+## Outcome-equivalence extension
+
+The outcome_equivalence directory contains selected reusable algorithms
+and synthetic checks supporting exact outcome grouping, multiplicity,
+weighting, alternative road segmentation and destination-set sensitivity.
+
+The public extension is adapted from the historical research
+implementation. It contains no restricted production datasets or
+private experimental outcomes.
+
+Run the additional synthetic checks from the repository root:
+
+    python -B outcome_equivalence/test_synthetic.py
+
+See outcome_equivalence/README.md for the implementation scope,
+input conventions and reproducibility limitations.

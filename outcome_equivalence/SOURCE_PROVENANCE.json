@@ -1,0 +1,23 @@
+{
+  "description": "Selected historical functions and documented public adaptations. Production execution scripts and data are excluded.",
+  "sources": {
+    "OE1": {
+      "historical_source_file": "00_AUDIT_EXECUTABLE.py",
+      "historical_sha256": "8b371b3cb91d170a18ae7ca3a7f3571f6949a143decef13488a8d0d9d166a551"
+    },
+    "OE13": {
+      "historical_source_file": "OE13_grouping.py",
+      "historical_sha256": "adb306889d52f3a546d25b07a9560396d56af8bc41b2e1f496fca0f4306c24a2"
+    },
+    "OE14": {
+      "historical_source_file": "01_VERIFY_AND_RANK.py",
+      "historical_sha256": "128fd41359c092bf0d59fba35b9a05f8b020d650807748265e8aba5736524308"
+    }
+  },
+  "adaptations": {
+    "OE1": "Selected reusable functions; production orchestration excluded.",
+    "OE13": "Grouping logic parameterized; study-specific input loading and fixed counts excluded.",
+    "OE14": "Population supplied explicitly; empty changed-outcome subsets handled.",
+    "tests": "Historical OE1 synthetic test and additional synthetic test cases."
+  }
+}
